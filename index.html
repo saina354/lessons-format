@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Angular Course Generator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+  <div class="max-w-5xl mx-auto">
+    <h1 class="text-3xl font-bold text-center text-blue-700 mb-6">📘 Angular Course Generator</h1>
+
+    <!-- Lesson 1 -->
+    <div class="border-2 border-blue-500 rounded-xl p-4 mb-6 bg-white shadow">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-4">Lesson 1: Introduction to Angular</h2>
+      <button onclick="toggleTopics('overview')" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 mb-4">Overview of Angular Framework</button>
+      <div id="overview" class="hidden space-y-4">
+        <div class="border border-gray-300 rounded-lg p-4 bg-gray-50">
+          <h3 class="text-lg font-semibold text-green-700">Detailed Explanations</h3>
+          <div id="detailed-answers" class="mt-2 text-gray-800 space-y-4"></div>
+        </div>
+        <div class="border border-gray-300 rounded-lg p-4 bg-gray-50">
+          <h3 class="text-lg font-semibold text-purple-700">JSON Format</h3>
+          <pre id="json-output" class="bg-black text-green-400 p-4 rounded-lg overflow-x-auto text-sm"></pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lesson 2 -->
+    <div class="border-2 border-green-500 rounded-xl p-4 mb-6 bg-white shadow">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-4">Lesson 2: Components and Data Binding</h2>
+      <button onclick="toggleTopics('components')" class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 mb-4">Components and Data Binding Overview</button>
+      <div id="components" class="hidden space-y-4">
+        <div class="border border-gray-300 rounded-lg p-4 bg-gray-50">
+          <h3 class="text-lg font-semibold text-green-700">Detailed Explanations</h3>
+          <div id="detailed-answers-2" class="mt-2 text-gray-800 space-y-4"></div>
+        </div>
+        <div class="border border-gray-300 rounded-lg p-4 bg-gray-50">
+          <h3 class="text-lg font-semibold text-purple-700">JSON Format</h3>
+          <pre id="json-output-2" class="bg-black text-green-400 p-4 rounded-lg overflow-x-auto text-sm"></pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lesson 3 -->
+    <div class="border-2 border-red-500 rounded-xl p-4 mb-6 bg-white shadow">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-4">Lesson 3: Directives and Pipes</h2>
+      <button onclick="toggleTopics('directives')" class="px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 mb-4">Directives and Pipes Overview</button>
+      <div id="directives" class="hidden space-y-4">
+        <div class="border border-gray-300 rounded-lg p-4 bg-gray-50">
+          <h3 class="text-lg font-semibold text-green-700">Detailed Explanations</h3>
+          <div id="detailed-answers-3" class="mt-2 text-gray-800 space-y-4"></div>
+        </div>
+        <div class="border border-gray-300 rounded-lg p-4 bg-gray-50">
+          <h3 class="text-lg font-semibold text-purple-700">JSON Format</h3>
+          <pre id="json-output-3" class="bg-black text-green-400 p-4 rounded-lg overflow-x-auto text-sm"></pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lesson 4 -->
+    <div class="border-2 border-yellow-500 rounded-xl p-4 mb-6 bg-white shadow">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-4">Lesson 4: Services and Dependency Injection</h2>
+      <button onclick="toggleTopics('services')" class="px-4 py-2 bg-yellow-600 text-white rounded-lg hover:bg-yellow-700 mb-4">Services and Dependency Injection Overview</button>
+      <div id="services" class="hidden space-y-4">
+        <div class="border border-gray-300 rounded-lg p-4 bg-gray-50">
+          <h3 class="text-lg font-semibold text-green-700">Detailed Explanations</h3>
+          <div id="detailed-answers-4" class="mt-2 text-gray-800 space-y-4"></div>
+        </div>
+        <div class="border border-gray-300 rounded-lg p-4 bg-gray-50">
+          <h3 class="text-lg font-semibold text-purple-700">JSON Format</h3>
+          <pre id="json-output-4" class="bg-black text-green-400 p-4 rounded-lg overflow-x-auto text-sm"></pre>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // Lesson 1 Data
+    const angularData = {
+      courseName: "Angular Latest",
+      module: {
+        id: 1,
+        title: "Introduction to Angular" ,
+        topics: [
+          { title: "Introduction to Angular", answer: "Angular is a TypeScript-based open-source web application framework developed and maintained by Google. It is used to build single-page applications (SPAs)." },
+          { title: "Architecture of Angular", answer: "Angular follows a component-driven architecture with Modules, Components, Templates, Services, Directives, and Routing." },
+          { title: "Components", answer: "Components are the core building blocks of Angular apps, containing HTML, CSS, and TypeScript logic." },
+          { title: "Data Binding", answer: "Data binding connects the component logic with the template using interpolation, property binding, event binding, and two-way binding." },
+          { title: "Directives", answer: "Directives add custom behavior to elements, like *ngIf, *ngFor, ngClass, and ngStyle." },
+          { title: "Services and Dependency Injection", answer: "Services contain reusable logic like APIs. DI injects these services into components." },
+          { title: "Routing and Navigation", answer: "Angular’s Router allows single-page navigation with lazy loading, route guards, etc." },
+          { title: "Advantages of Angular", answer: "Angular offers modularity, TypeScript support, cross-platform development, and Google’s backing." }
+        ]
+      }
+    };
+
+    // Lesson 2 Data
+    const lesson2Data = {
+      courseName: "Angular Latest",
+      module: {
+        id: 2,
+        title: "Components and Data Binding",
+        topics: [
+          { title: "Components Overview", answer: "Components combine logic, template, and style to build UI sections." },
+          { title: "Template and Style", answer: "Templates define views; styles define presentation using CSS." },
+          { title: "Data Binding Types", answer: "Angular supports interpolation, property binding, event binding, and two-way binding." },
+          { title: "Input and Output Properties", answer: "Components communicate with @Input (data in) and @Output (event out)." },
+          { title: "Lifecycle Hooks", answer: "Hooks like ngOnInit, ngOnChanges, ngOnDestroy manage component lifecycle." },
+          { title: "Structural Directives", answer: "*ngIf, *ngFor dynamically add/remove DOM elements." },
+          { title: "Attribute Directives", answer: "ngClass, ngStyle modify appearance dynamically." },
+          { title: "Best Practices", answer: "Keep components reusable, modular, and maintainable." }
+        ]
+      }
+    };
+
+    // Lesson 3 Data
+    const lesson3Data = {
+      courseName: "Angular Latest",
+      module: {
+        id: 3,
+        title: "Directives and Pipes",
+        topics: [
+          { title: "What are Directives?", answer: "Directives let you manipulate DOM structure, style, or behavior." },
+          { title: "Structural Directives", answer: "Examples: *ngIf, *ngFor, *ngSwitch – modify DOM structure." },
+          { title: "Attribute Directives", answer: "Examples: ngClass, ngStyle – modify appearance or behavior." },
+          { title: "Custom Directives", answer: "Developers can build custom directives for reusable logic." },
+          { title: "What are Pipes?", answer: "Pipes transform displayed data, e.g., date, currency, uppercase." },
+          { title: "Built-in Pipes", answer: "DatePipe, CurrencyPipe, PercentPipe, UpperCasePipe, LowerCasePipe." },
+          { title: "Custom Pipes", answer: "Custom pipes transform data not covered by built-in ones." },
+          { title: "Best Practices", answer: "Use pipes for display only; keep directives simple and reusable." }
+        ]
+      }
+    };
+
+    // Lesson 4 Data
+    const lesson4Data = {
+      courseName: "Angular Latest",
+      module: {
+        id: 4,
+        title: "Services and Dependency Injection",
+        topics: [
+          { title: "What are Services?", answer: "Services provide reusable logic like data fetching, authentication, and business logic." },
+          { title: "Creating Services", answer: "Services are created using Angular CLI and annotated with @Injectable decorator." },
+          { title: "Dependency Injection (DI)", answer: "DI provides instances of services to components or other services." },
+          { title: "Singleton Services", answer: "By default, services provided in root are singletons shared across the app." },
+          { title: "Service Providers", answer: "Services can be provided in root, a specific module, or a component." },
+          { title: "Injecting Services", answer: "Use constructor injection to access services inside components." },
+          { title: "Best Practices for Services", answer: "Keep components lightweight, put heavy logic into services, use modular design." },
+          { title: "Real-World Use Cases", answer: "Services handle APIs, authentication, state management, and reusable logic." }
+        ]
+      }
+    };
+
+    function toggleTopics(id) {
+      const section = document.getElementById(id);
+      section.classList.toggle("hidden");
+
+      if (!section.classList.contains("hidden")) {
+        let data, answersDiv, jsonOutput;
+
+        if (id === 'overview') {
+          data = angularData; answersDiv = document.getElementById("detailed-answers"); jsonOutput = document.getElementById("json-output");
+        } else if (id === 'components') {
+          data = lesson2Data; answersDiv = document.getElementById("detailed-answers-2"); jsonOutput = document.getElementById("json-output-2");
+        } else if (id === 'directives') {
+          data = lesson3Data; answersDiv = document.getElementById("detailed-answers-3"); jsonOutput = document.getElementById("json-output-3");
+        } else if (id === 'services') {
+          data = lesson4Data; answersDiv = document.getElementById("detailed-answers-4"); jsonOutput = document.getElementById("json-output-4");
+        }
+
+        // Load detailed explanations
+        answersDiv.innerHTML = "";
+        data.module.topics.forEach((topic, index) => {
+          const div = document.createElement("div");
+          div.classList.add("border", "border-gray-300", "rounded-md", "p-3", "bg-white");
+          div.innerHTML = `<h4 class="font-bold text-blue-600">${index + 1}. ${topic.title}</h4>
+                           <p class="text-gray-700 mt-1">${topic.answer}</p>`;
+          answersDiv.appendChild(div);
+        });
+
+        // Load JSON output
+        jsonOutput.textContent = JSON.stringify(data, null, 2);
+      }
+    }
+  </script>
+</body>
+</html>
